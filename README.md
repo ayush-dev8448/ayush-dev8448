@@ -1,7 +1,7 @@
 # Hi 👋, I'm Ayush
 **Computer Engineering Student | Aspiring Software Developer | Cybersecurity & AI/ML Enthusiast**
 
-Email Me 👉 ✉️ **ayushyaduvanshi863@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Open to collaboration, innovative projects, and learning opportunities. Feel free to connect with me on LinkedIn.
 
  Currently working on    : Software development and cybersecurity projects.<br> Open to collaboration  : Open-source contributions and innovative technology projects.<br> Seeking guidance in     : Advanced problem-solving and practical software development.<br> Currently learning         : Data Structures & Algorithms, Python, and Cybersecurity.<br> Technical interests        : Programming, Networking, Software Development, and AI/ML.<br> Passionate about          : Building practical solutions and exploring emerging technologies.
 
