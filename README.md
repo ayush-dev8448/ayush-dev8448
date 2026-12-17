@@ -31,7 +31,9 @@ Open to collaboration, innovative projects, and learning opportunities. Feel fre
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ayush-dev8448&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 
-### ✍️ Random Dev Quote
+
+💡 Developer's Inspiration
+
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ## 🔝 Top Contributed Repo
